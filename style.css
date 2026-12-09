@@ -1,0 +1,7 @@
+body{margin:0;font-family:"Hiragino Sans","Noto Sans JP",sans-serif;color:#1d1d1f;background:#fbf8f1;
+background-image:linear-gradient(rgba(70,110,170,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(70,110,170,.10) 1px,transparent 1px);background-size:28px 28px;line-height:1.9}
+main{max-width:760px;margin:0 auto;padding:40px 22px 80px}
+h1{font-size:30px;margin:0 0 8px}h1 .mk{background:linear-gradient(transparent 60%,rgba(255,213,74,.8) 60%)}
+h2{font-size:20px;border-left:6px solid #ef8a3a;padding-left:10px;margin-top:36px}
+a{color:#1f5fbf}nav a{margin-right:16px}footer{margin-top:48px;font-size:13px;color:#666}
+.card{background:#fff;border-radius:8px;padding:18px 22px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
